@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS | Help Feed Shelter Pets</title>
+
+    <link rel="stylesheet" href="LearnMore3.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        PAWS<span>®</span>
+        <small>FIND YOUR ANIMAL BUDDY</small>
+    </a>
+
+    <nav class="main-nav">
+
+        <div class="nav-dropdown">
+            <button class="dropdown-toggle">
+                FIND A PET <span class="arrow"></span>
+            </button>
+
+            <div class="dropdown-menu">
+                <div class="dropdown-heading">Find Other Pets</div>
+                <a href="dogsFrontPage.html" class="dropdown-item">🐕 Dogs</a>
+                <a href="cats.html" class="dropdown-item">🐈 Cats</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <button class="dropdown-toggle">
+                ALL ABOUT PETS <span class="arrow"></span>
+            </button>
+
+            <div class="dropdown-menu about-menu">
+
+                <div class="about-group">
+                    <button class="about-group-toggle">
+                        Adopt or Get Involved <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="About.html">About PAWS</a>
+                        <a href="AdoptOrGetInvolved.html">Adopt Or Get Involved</a>
+                        <a href="Adopting.html">Adopting Pets</a>
+                        <a href="Shelter.html">Animal Shelters & Rescues</a>
+                        <a href="Foundation.html">PAWS Foundation</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button class="about-group-toggle">
+                        Dogs & Puppies <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="#">Dog Adoption</a>
+                        <a href="#">Dog Breeds</a>
+                 
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button class="about-group-toggle">
+                        Cats & Kittens <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="#">Cat Adoption</a>
+                        <a href="#">Cat Breeds</a>
+                    
+                    </div>
+                </div>
+
+            
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="nav-right">
+        <a href="#" class="favorite" aria-label="Favorites">
+            <i class="fas fa-heart">❤️</i>
+        </a>
+
+        <a href="signin.html" class="signin-btn">
+            <i class="fas fa-user"></i> SIGN IN
+        </a>
+    </div>
+
+</header>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a href="AdoptOrGetInvolved.html">Adopt Or Get Involved</a>
+    <span>›</span>
+    <span class="current">Help Feed Shelter Pets</span>
+</div>
+
+
+<!-- MAIN PAGE -->
+<main class="shelter-container">
+
+    <h1 class="page-title">Help Feed Shelter Pets</h1>
+
+    <!-- ANNIVERSARY HERO -->
+    <section class="anniversary-hero">
+
+        <img
+            src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1600&q=85"
+            alt="Shelter dogs and cats">
+
+        <div class="hero-overlay"></div>
+
+        <div class="anniversary-logo">
+            <span class="logo-heart"><i class="fas fa-heart"></i></span>
+            <span class="number-30">30</span>
+            <span class="years-text">years of happy tails</span>
+            <span class="hero-brand">petfinder<span>®</span></span>
+        </div>
+
+    </section>
+
+    <h2 class="hero-caption">
+        The best accessory? An adopted pet.
+    </h2>
+
+    <p class="intro-description">
+        In honor of 30 years of Petfinder, celebrate shelter dogs and beloved
+        friends! Read stories, learn about shelters, and discover ways to help
+        pets waiting for their forever homes. Take a joy-scroll through a few
+        pet profiles while you're here.
+    </p>
+
+
+    <!-- FEATURED VIDEO -->
+    <section class="featured-video">
+
+        <div class="video-thumbnail" id="videoThumbnail">
+
+            <img
+                src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=85"
+                alt="People and dogs at an animal event">
+
+            <div class="video-top-label">
+                <i class="fas fa-paw"></i>
+                Petfinder: Making Happy Tails
+            </div>
+
+            <button class="play-button" id="playVideo" aria-label="Play video">
+                <i class="fas fa-play"></i>
+            </button>
+
+            <div class="video-bottom-label">
+                <span><i class="fas fa-volume-up"></i> Featured video</span>
+                <span><i class="fab fa-youtube"></i> Watch on YouTube</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO MODAL -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <button class="close-video" id="closeVideo">&times;</button>
+            <div class="video-placeholder">
+                <i class="fab fa-youtube"></i>
+                <h3>Featured Petfinder Video</h3>
+                <p>Replace this area with your chosen YouTube video embed.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- STORY 1: PETS -->
+    <section class="content-row">
+
+        <div class="pet-gallery">
+
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=85" alt="Happy dog">
+            <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=400&q=85" alt="Pet portrait">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400&q=85" alt="Dog">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=400&q=85" alt="Cat">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=400&q=85" alt="Small dog">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&q=85" alt="Cat">
+
+        </div>
+
+        <div class="content-text">
+            <h2>Meet the Pets Strutting Right Into Your Heart</h2>
+
+            <p>
+                The runway stars from Animal Haven are finding their forever
+                homes! Every shelter pet deserves their moment in the spotlight.
+                Find your perfect match!
+            </p>
+
+            <a href="#" class="purple-button">VIEW ALL DOGS</a>
+            <a href="#" class="purple-button">VIEW ALL CATS</a>
+        </div>
+
+    </section>
+
+
+    <!-- STORY 2: HELP FEED PETS -->
+    <section class="content-row reverse-row">
+
+        <div class="content-text">
+            <h2>Help Feed Shelter Pets with Just a Click</h2>
+
+            <p>
+                For Petfinder's 30th anniversary, we're donating free meals
+                to shelter pets, and you can help.
+            </p>
+
+            <p>
+                From August 17th to November 30th, you can help make a donation
+                with just a few clicks.
+            </p>
+
+            <ul class="benefit-list">
+                <li><i class="fas fa-heart"></i> Favorite a pet profile</li>
+                <li><i class="fas fa-user"></i> Create an adopter profile</li>
+                <li><i class="fas fa-paw"></i> Search an adoption inquiry</li>
+            </ul>
+
+            <a href="#" class="purple-button">LEARN MORE</a>
+        </div>
+
+        <div class="content-image">
+            <img
+                src="https://images.unsplash.com/photo-1551717743-49959800b1f6?auto=format&fit=crop&w=900&q=85"
+                alt="Shelter dog receiving affection">
+        </div>
+
+    </section>
+
+
+    <!-- STORY 3: CHARITIES -->
+    <section class="content-row">
+
+        <div class="content-image">
+            <img
+                src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=900&q=85"
+                alt="People supporting a charity">
+        </div>
+
+        <div class="content-text">
+            <h2>Small Actions, Millions of Full Bowls</h2>
+
+            <p>
+                Through our partnership with Greater Good Charities, we're
+                donating up to 6 million meals to shelter pets. It is only
+                one way to make a difference and help pets waiting for
+                adoption.
+            </p>
+
+            <a href="#" class="purple-button">READ MORE ABOUT US</a>
+        </div>
+
+    </section>
+
+
+    <!-- STORY 4: FAVORITE PET PROFILE -->
+    <section class="content-row reverse-row">
+
+        <div class="content-text">
+            <h2>Favorite a Pet's Profile</h2>
+
+            <p>
+                Donate one meal to an adoptable pet.
+            </p>
+
+            <p>
+                Take a joy-scroll through PAWS! Tap the heart on a pet
+                profile, and PAWS will donate one Purina® meal to a
+                shelter pet.
+            </p>
+
+            <a href="#" class="purple-button">START FAVORITING</a>
+        </div>
+
+        <div class="content-image">
+            <img
+                src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=85"
+                alt="Kitten looking for a home">
+        </div>
+
+    </section>
+
+
+    <!-- STORY 5: ADOPTER PROFILE -->
+    <section class="content-row">
+
+        <div class="content-image">
+            <img
+                src="https://images.unsplash.com/photo-1601758123927-196d2f0b1e2c?auto=format&fit=crop&w=900&q=85"
+                alt="Dog waiting for adoption">
+        </div>
+
+        <div class="content-text">
+            <h2>Create Adopter Profile</h2>
+
+            <p>
+                Donate one meal to an adoptable pet.
+            </p>
+
+            <p>
+                Start building your adopter profile — you'll get personalized
+                pet matches in your inbox, and Petfinder will donate one
+                Purina® meal to a shelter pet.
+            </p>
+
+            <a href="#" class="purple-button">CREATE PROFILE</a>
+        </div>
+
+    </section>
+
+
+    <!-- STORY 6: ADOPTION INQUIRY -->
+    <section class="content-row reverse-row">
+
+        <div class="content-text">
+            <h2>Submit an Adoption Inquiry Form</h2>
+
+            <p>
+                Donate 3 cups of meals to an adoptable pet.
+            </p>
+
+            <p>
+                Take the first step to bringing home your new best friend.
+                PAWS will donate a day's worth of Purina® meals to a
+                shelter pet when you submit an adoption inquiry.
+            </p>
+
+            <a href="#" class="purple-button">FIND YOUR NEW BEST FRIEND</a>
+        </div>
+
+        <div class="content-image">
+            <img
+                src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=900&q=85"
+                alt="Person with their adopted dog">
+        </div>
+
+    </section>
+
+
+    <!-- STORY 7: GOOD STORY -->
+    <section class="content-row">
+
+        <div class="content-image">
+            <img
+                src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=900&q=85"
+                alt="Dogs enjoying time together">
+        </div>
+
+        <div class="content-text">
+            <h2>Every Good Story Starts With A Wish.</h2>
+
+            <p>
+                30 years ago, PAWS started as a wish to connect more
+                pets with more people. That's what made countless
+                connections possible. With more than thousands of pets
+                waiting for a loving home, every adoption creates another
+                heartwarming story.
+            </p>
+
+            <a href="#" class="purple-button">WATCH NOW</a>
+        </div>
+
+    </section>
+
+
+    <p class="disclaimer">
+        *Donated meals vary based on product availability. Meal size is based
+        on feeding recommendations for an average-sized dog and average cat.
+    </p>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 PAWS. All Rights Reserved.</p>
+    <p>Find a friend. Give a pet a home. ❤️</p>
+</footer>
+
+
+<script src="LearnMore3.js"></script>
+
+</body>
+</html>

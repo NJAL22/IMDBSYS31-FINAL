@@ -1,0 +1,43 @@
+
+/* DOGS PAGE
+   Shared design comes from cats.css.
+*/
+
+#dogGrid {
+    width: 100%;
+}
+
+/* Dog cards follow the exact Cats card layout. */
+#dogGrid .cat-card {
+    width: 100%;
+}
+
+/* Same image dimensions as Cats cards. */
+#dogGrid .cat-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Same result counter design as Cats. */
+#dogCount {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Dog card description. */
+#dogGrid .cat-description {
+    overflow-wrap: break-word;
+}
+
+/* Responsive layout. */
+@media (max-width: 900px) {
+    #dogGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #dogGrid {
+        grid-template-columns: 1fr;
+    }
+}

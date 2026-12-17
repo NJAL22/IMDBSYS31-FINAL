@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS - Dogs & Puppies</title>
+    <link rel="stylesheet" href="cats.css">
+    <link rel="stylesheet" href="dogs.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        PAWS<span>®</span>
+        <small>FIND YOUR ANIMAL BUDDY</small>
+    </a>
+
+    <nav class="main-nav">
+        <div class="nav-dropdown">
+            <button type="button" class="dropdown-toggle">
+                FIND A PET <span class="arrow"></span>
+            </button>
+            <div class="dropdown-menu">
+                <div class="dropdown-heading">Find Other Pets</div>
+                <a href="dogsFrontPage.html" class="dropdown-item">🐕 Dogs</a>
+                <a href="cats.html" class="dropdown-item">🐈 Cats</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <button type="button" class="dropdown-toggle">
+                ALL ABOUT PETS <span class="arrow"></span>
+            </button>
+
+            <div class="dropdown-menu about-menu">
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Adopt or Get Involved <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="AdoptOrGetInvolved.html">Explore Adopt or Get Involved</a>
+                        <a href="About.html">About PAWS</a>
+                        <a href="Adopting.html">Adopting Pets</a>
+                        <a href="Shelter.html">Animal Shelters &amp; Rescues</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Dogs &amp; Puppies <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="dogsFrontPage.html">Explore Dogs &amp; Puppies</a>
+                        <a href="#">Dog Breeds</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Cats &amp; Kittens <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="cats.html">Explore Cats &amp; Kittens</a>
+                        <a href="#">Cat Breeds</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="nav-right">
+        <a href="#" class="favorite" aria-label="Favorites">❤️</a>
+        <a href="signin.html" class="signin-btn">
+            <span class="signin-icon">♟</span> SIGN IN
+        </a>
+    </div>
+</header>
+
+<section class="promo-banner">
+    <p>Every dog deserves a loving home. Find your loyal companion today!</p>
+</section>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">MEET YOUR NEW BEST FRIEND</span>
+        <h1>Find Your <span>Perfect</span> Dog</h1>
+        <p>
+            From playful puppies to loving adult dogs, discover a canine
+            companion who will bring happiness and warmth into your home.
+        </p>
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=85"
+            alt="Golden retriever dog">
+    </div>
+</section>
+
+<section class="search-section">
+    <div class="search-box">
+        <div class="search-input">
+            <label for="dogSearch">Search dogs</label>
+            <input type="text" id="dogSearch" placeholder="Enter dog name or breed">
+        </div>
+
+        <div class="search-input">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="City or ZIP code">
+        </div>
+
+        <button id="searchButton" type="button">SEARCH DOGS</button>
+    </div>
+</section>
+
+<main class="page-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-heading">
+            <h2>Find Your Best Match</h2>
+            <p>Choose the qualities you are looking for in a dog.</p>
+        </div>
+
+        <button class="clear-filters" id="clearFilters" type="button">
+            Clear All Filters
+        </button>
+
+        <div class="filter-group open">
+            <button class="filter-toggle" type="button">
+                Age <span>−</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="age-filter" value="Baby"> Baby / Puppy</label>
+                <label><input type="checkbox" class="age-filter" value="Young"> Young</label>
+                <label><input type="checkbox" class="age-filter" value="Adult"> Adult</label>
+                <label><input type="checkbox" class="age-filter" value="Senior"> Senior</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Gender <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="gender-filter" value="Male"> Male</label>
+                <label><input type="checkbox" class="gender-filter" value="Female"> Female</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Size <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="size-filter" value="Small"> Small</label>
+                <label><input type="checkbox" class="size-filter" value="Medium"> Medium</label>
+                <label><input type="checkbox" class="size-filter" value="Large"> Large</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Coat Length <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="coat-filter" value="Short"> Short Hair</label>
+                <label><input type="checkbox" class="coat-filter" value="Medium"> Medium Hair</label>
+                <label><input type="checkbox" class="coat-filter" value="Long"> Long Hair</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Good With <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="good-filter" value="Children"> Children</label>
+                <label><input type="checkbox" class="good-filter" value="Dogs"> Other Dogs</label>
+                <label><input type="checkbox" class="good-filter" value="Cats"> Cats</label>
+            </div>
+        </div>
+    </aside>
+
+    <section class="results-section">
+        <div class="results-heading">
+            <div>
+                <span class="section-label">ADOPT A DOG</span>
+                <h2>Dogs &amp; Puppies Available for Adoption</h2>
+                <p>Meet the dogs waiting for their forever homes.</p>
+            </div>
+
+            <div class="result-count">
+                <strong id="dogCount">0</strong>
+                <span>Dogs found</span>
+            </div>
+        </div>
+
+        <div class="results-toolbar">
+            <span>Browse our adorable dogs</span>
+            <select id="sortDogs">
+                <option value="default">Sort: Recommended</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+
+        <div class="cat-grid" id="dogGrid"></div>
+
+        <div class="no-results" id="noResults" style="display:none;">
+            <h3>No dogs found</h3>
+            <p>Try changing your search or filters to find your perfect companion.</p>
+            <button type="button" id="resetSearch">Show All Dogs</button>
+        </div>
+    </section>
+</main>
+
+<section class="adoption-banner">
+    <div>
+        <span>OPEN YOUR HEART</span>
+        <h2>A Loving Home Changes Everything.</h2>
+        <p>Give a dog a second chance at happiness. Your new best friend might be waiting for you.</p>
+    </div>
+    <a href="Adopting.html">LEARN ABOUT ADOPTION</a>
+</section>
+
+<footer class="footer">
+    <a href="index.html" class="footer-logo">PAWS®</a>
+    <p>Find your animal buddy. Give them a forever home.</p>
+    <p>© 2026 PAWS. All rights reserved.</p>
+</footer>
+
+<script src="auth-header.js"></script>
+<script src="dogs.js"></script>
+</body>
+</html>

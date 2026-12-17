@@ -1,0 +1,917 @@
+
+/* =========================================
+   PAWS HOMEPAGE - COMPLETE ADJUSTED CSS
+========================================= */
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f0eff2;
+    color: #25202b;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 1000;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #7000c9;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    font-size: 11px;
+    vertical-align: top;
+}
+
+/* =========================================
+   MAIN NAVIGATION
+========================================= */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav > a {
+    color: #333;
+    font-size: 13px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.main-nav > a:hover {
+    color: #7000c9;
+}
+
+/* =========================================
+   DROPDOWN CONTAINER
+========================================= */
+
+.nav-dropdown {
+    position: relative;
+}
+
+/* MAIN DROPDOWN BUTTON */
+
+.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 11px 21px;
+
+    background: linear-gradient(135deg, #7000c9, #52008f);
+    color: white;
+
+    border: 2px solid transparent;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(112, 0, 201, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.dropdown-toggle:hover {
+    background: linear-gradient(135deg, #8500ed, #6500ad);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 17px rgba(112, 0, 201, 0.3);
+}
+
+/* MAIN DROPDOWN ARROW */
+
+.dropdown-toggle .arrow {
+    width: 8px;
+    height: 8px;
+
+    display: inline-block;
+
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+
+    transform: rotate(45deg);
+    margin-top: -5px;
+
+    transition: transform 0.3s ease;
+}
+
+.nav-dropdown.open > .dropdown-toggle .arrow {
+    transform: rotate(225deg);
+    margin-top: 4px;
+}
+
+/* =========================================
+   DROPDOWN MENU
+========================================= */
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 20px);
+    right: 0;
+
+    width: 245px;
+
+    background: #3d006d;
+
+    border-radius: 12px;
+    padding: 10px 0;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+
+    transition: all 0.3s ease;
+
+    z-index: 1001;
+}
+
+/* SHOW DROPDOWN */
+
+.nav-dropdown.open > .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* =========================================
+   FIND A PET DROPDOWN
+========================================= */
+
+.dropdown-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 13px 20px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.heading-arrow {
+    color: #ffffff;
+    font-size: 17px;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 11px 20px;
+
+    color: #e8d5fa;
+    font-size: 12px;
+    font-weight: 500;
+
+    transition: all 0.25s ease;
+}
+
+.dropdown-item:hover {
+    background: #7000c9;
+    color: white;
+    padding-left: 26px;
+}
+
+.pet-icon {
+    width: 25px;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* =========================================
+   ALL ABOUT PETS DROPDOWN
+========================================= */
+
+.about-menu {
+    width: 290px;
+    max-height: 75vh;
+    overflow-y: auto;
+
+    left: auto;
+    right: 0;
+
+    border-radius: 10px;
+}
+
+/* CUSTOM SCROLLBAR */
+
+.about-menu::-webkit-scrollbar {
+    width: 6px;
+}
+
+.about-menu::-webkit-scrollbar-thumb {
+    background: #a34be5;
+    border-radius: 10px;
+}
+
+.about-menu::-webkit-scrollbar-track {
+    background: #2c004e;
+}
+
+/* ABOUT PETS GROUP */
+
+.about-group {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* SUBMENU BUTTON */
+
+.about-group-toggle {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 20px;
+
+    background: transparent;
+    border: none;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+}
+
+.about-group-toggle:hover {
+    background: #7000c9;
+}
+
+/* SUBMENU ARROW */
+
+.about-group-toggle .arrow {
+    width: 7px;
+    height: 7px;
+
+    flex-shrink: 0;
+
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+
+    transform: rotate(45deg);
+    margin-top: -4px;
+
+    transition: transform 0.3s ease;
+}
+
+.about-group.open .about-group-toggle .arrow {
+    transform: rotate(225deg);
+    margin-top: 4px;
+}
+
+/* EXPANDABLE SUBMENU */
+
+.about-submenu {
+    max-height: 0;
+    overflow: hidden;
+
+    background: #2c004e;
+
+    transition: max-height 0.35s ease;
+}
+
+.about-group.open .about-submenu {
+    max-height: 500px;
+}
+
+/* SUBMENU LINKS */
+
+.about-submenu a {
+    display: block;
+
+    padding: 10px 20px 10px 32px;
+
+    color: #e8d5fa;
+    font-size: 12px;
+    font-weight: 400;
+
+    transition: all 0.25s ease;
+}
+
+.about-submenu a:hover {
+    background: #7000c9;
+    color: white;
+    padding-left: 38px;
+}
+
+/* OTHER TYPES OF PETS LINK */
+
+.about-group-link {
+    display: block;
+
+    padding: 14px 20px;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: background 0.3s ease;
+}
+
+.about-group-link:hover {
+    background: #7000c9;
+}
+
+/* =========================================
+   HEADER RIGHT SIDE
+========================================= */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.heart {
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.heart:hover {
+    transform: scale(1.2);
+}
+
+.signin {
+    padding: 10px 20px;
+
+    background: #7000c9;
+    color: white;
+
+    border-radius: 25px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.signin:hover {
+    background: #52008f;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 470px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(rgba(37, 0, 65, 0.68), rgba(37, 0, 65, 0.68)),
+        url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1800&q=85');
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    display: flex;
+    align-items: center;
+
+    width: min(650px, 90%);
+    padding: 8px;
+
+    background: white;
+    border-radius: 40px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    margin-bottom: 35px;
+}
+
+.search-box input {
+    width: 50%;
+    min-width: 0;
+
+    padding: 13px 18px;
+
+    border: none;
+    outline: none;
+
+    color: #333;
+    font-size: 13px;
+}
+
+.search-box input:first-child {
+    border-right: 1px solid #ddd;
+}
+
+.search-box button {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #7000c9;
+    color: white;
+
+    font-size: 25px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.search-box button:hover {
+    background: #52008f;
+    transform: scale(1.08);
+}
+
+/* HERO TEXT */
+
+.hero h1 {
+    max-width: 850px;
+
+    font-size: clamp(28px, 4vw, 45px);
+    font-weight: 800;
+    line-height: 1.25;
+
+    margin-bottom: 15px;
+
+    animation: fadeUp 0.8s ease both;
+}
+
+.hero p {
+    font-size: 15px;
+    font-weight: 400;
+
+    animation: fadeUp 1s ease both;
+}
+
+/* =========================================
+   PET CATEGORIES - CENTERED
+========================================= */
+
+.categories {
+    display: grid;
+
+    /* THREE EQUAL COLUMNS */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+    /* CENTER THE ENTIRE CATEGORY CONTAINER */
+    width: 100%;
+    max-width: 830px;
+
+    margin: -45px auto 80px;
+    padding: 0 15px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.category {
+    min-height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    background: white;
+    border-radius: 15px;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+.category:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(112, 0, 201, 0.16);
+}
+
+.category .icon {
+    font-size: 38px;
+    transition: transform 0.3s ease;
+}
+
+.category:hover .icon {
+    transform: scale(1.2) rotate(-5deg);
+}
+
+.category p {
+    color: #3d006d;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* =========================================
+   IMPACT SECTION
+========================================= */
+
+.impact {
+    max-width: 1100px;
+
+    margin: 0 auto 90px;
+    padding: 0 25px;
+
+    text-align: center;
+}
+
+.impact h2 {
+    color: #3d006d;
+
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 800;
+
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+.impact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* IMPACT CARDS */
+
+.impact-card {
+    padding: 35px 25px;
+
+    background: white;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    transition: all 0.3s ease;
+}
+
+.impact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(112, 0, 201, 0.12);
+}
+
+.impact-icon {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.impact-card h3 {
+    color: #3d006d;
+
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin-bottom: 13px;
+}
+
+.impact-card p {
+    color: #777;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+.learn-more {
+    display: inline-block;
+
+    color: #7000c9;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    border-bottom: 2px solid #7000c9;
+    padding-bottom: 4px;
+
+    transition: all 0.3s ease;
+}
+
+.learn-more:hover {
+    color: #52008f;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 25px 7%;
+
+    background: #2c004e;
+    color: white;
+
+    font-size: 12px;
+}
+
+footer p {
+    line-height: 1.6;
+}
+
+/* =========================================
+   SCROLL REVEAL ANIMATION
+========================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   GENERAL ANIMATIONS
+========================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 15px 4%;
+    }
+
+    .main-nav {
+        gap: 12px;
+    }
+
+    .dropdown-toggle {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .categories {
+        max-width: 800px;
+        gap: 15px;
+    }
+
+    .impact-container {
+        gap: 15px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 12px;
+    }
+
+    .header-right {
+        margin-left: auto;
+    }
+
+    .dropdown-toggle {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+
+    .dropdown-menu {
+        right: auto;
+        left: 50%;
+        transform: translate(-50%, 12px);
+    }
+
+    .nav-dropdown.open > .dropdown-menu {
+        transform: translate(-50%, 0);
+    }
+
+    .about-menu {
+        left: auto;
+        right: 0;
+        transform: translateY(12px);
+    }
+
+    .nav-dropdown.open > .about-menu {
+        transform: translateY(0);
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        padding: 12px 10px;
+        font-size: 11px;
+    }
+
+    /* TWO-COLUMN CATEGORY LAYOUT ON MOBILE */
+
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 500px;
+
+        margin: -35px auto 60px;
+
+        gap: 15px;
+        padding: 0 18px;
+    }
+
+    .category {
+        min-height: 130px;
+    }
+
+    .impact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-card {
+        padding: 30px 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .header-right {
+        gap: 9px;
+    }
+
+    .signin {
+        padding: 9px 13px;
+        font-size: 10px;
+    }
+
+    .dropdown-toggle {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    .search-box input {
+        padding: 10px 7px;
+        font-size: 10px;
+    }
+
+    .search-box button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .about-menu {
+        width: min(290px, 90vw);
+    }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
